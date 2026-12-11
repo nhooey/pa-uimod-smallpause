@@ -11,3 +11,5 @@
 
 # Bytecode from running tools/smallpause.py and its tests.
 __pycache__/
+
+/.envrc.local
