@@ -1,4 +1,4 @@
-"""Tests for tools/smallpause.py's argument parsing and pure core, and for
+"""Tests for scripts/smallpause.py's argument parsing and pure core, and for
 `install` and `uninstall` run against scratch client_mods directories.
 
 Run with `python3 -m unittest discover -s tests` from the repository root;
@@ -13,7 +13,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import smallpause as sp  # noqa: E402
 

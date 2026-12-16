@@ -12,12 +12,13 @@ rest of the interface while the game is paused.
 - `ui/mods/smallpause/smallpause.js`: the mod itself, jQuery calls that
   restyle the pause popup's elements.
 - `img/`: the icon and the screenshots the README shows.
-- `tools/smallpause.py`: the `smallpause` command, standard-library Python.
+- `scripts/smallpause.py`: the `smallpause` command, standard-library Python.
 
 ## Building and testing
 
-There is no build step. `nix develop` enters the dev shell, which installs
-the agent skills in `skills-devshell/`; `menu` lists its commands:
+There is no build step. `nix develop` enters the dev shell, and project skills
+are declared in `.agents/skills.yaml` (reconciled via `direnv`); `menu` lists
+its commands:
 
 - `check`: `nix flake check`, which runs `smallpause check-modinfo`, the
   unit tests and the formatting check.
@@ -25,7 +26,7 @@ the agent skills in `skills-devshell/`; `menu` lists its commands:
   fields the game reads, and that each `coui://` scene script and the icon
   exist in the repository.
 - `unit-test`: runs `tests/test_smallpause.py`, the tests of
-  `tools/smallpause.py`.
+  `scripts/smallpause.py`.
 - `fmt`: formats Nix and Python with treefmt.
 - `smallpause install`: copies the mod into the game's `client_mods/`
   directory (`--client-mods` or `$PA_CLIENT_MODS` names another, `-n` only
